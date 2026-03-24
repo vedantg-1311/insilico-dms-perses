@@ -1,0 +1,12 @@
+dG (complex) = -10.166 kT
+dG (complex) = -6.061 kcal/mol
+Bootstrap error = ±0.102 kcal/mol
+Nf = 200, Nr = 200
+
+dG (apo) = -10.118 kT
+dG (apo) = -6.032 kcal/mol
+Bootstrap error = ±0.077 kcal/mol
+Nf = 200, Nr = 200
+
+ddG (computational) = -0.029 kcal/mol
+ddG (experimental) = 0.0 kcal/mol

@@ -1,0 +1,1000 @@
+round=0 platform=CUDA
+  step=forward_eq_0 time elapsed: 0h 3m 6.94s platform=CUDA
+  step=forward_neq_0 time elapsed: 0h 3m 54.32s platform=CUDA
+  step=reverse_eq_0 time elapsed: 0h 6m 54.35s platform=CUDA
+  step=reverse_neq_0 time elapsed: 0h 7m 39.38s platform=CUDA
+round=1 platform=CUDA
+  step=forward_eq_1 time elapsed: 0h 10m 33.72s platform=CUDA
+  step=forward_neq_1 time elapsed: 0h 11m 19.97s platform=CUDA
+  step=reverse_eq_1 time elapsed: 0h 14m 26.40s platform=CUDA
+  step=reverse_neq_1 time elapsed: 0h 15m 14.06s platform=CUDA
+round=2 platform=CUDA
+  step=forward_eq_2 time elapsed: 0h 18m 20.30s platform=CUDA
+  step=forward_neq_2 time elapsed: 0h 19m 6.55s platform=CUDA
+  step=reverse_eq_2 time elapsed: 0h 22m 12.78s platform=CUDA
+  step=reverse_neq_2 time elapsed: 0h 23m 0.40s platform=CUDA
+round=3 platform=CUDA
+  step=forward_eq_3 time elapsed: 0h 26m 0.57s platform=CUDA
+  step=forward_neq_3 time elapsed: 0h 26m 46.33s platform=CUDA
+  step=reverse_eq_3 time elapsed: 0h 29m 54.47s platform=CUDA
+  step=reverse_neq_3 time elapsed: 0h 30m 41.68s platform=CUDA
+round=4 platform=CUDA
+  step=forward_eq_4 time elapsed: 0h 33m 48.99s platform=CUDA
+  step=forward_neq_4 time elapsed: 0h 34m 36.54s platform=CUDA
+  step=reverse_eq_4 time elapsed: 0h 37m 42.96s platform=CUDA
+  step=reverse_neq_4 time elapsed: 0h 38m 28.53s platform=CUDA
+round=5 platform=CUDA
+  step=forward_eq_5 time elapsed: 0h 41m 22.63s platform=CUDA
+  step=forward_neq_5 time elapsed: 0h 42m 7.84s platform=CUDA
+  step=reverse_eq_5 time elapsed: 0h 45m 2.34s platform=CUDA
+  step=reverse_neq_5 time elapsed: 0h 45m 47.63s platform=CUDA
+round=6 platform=CUDA
+  step=forward_eq_6 time elapsed: 0h 48m 41.96s platform=CUDA
+  step=forward_neq_6 time elapsed: 0h 49m 27.26s platform=CUDA
+  step=reverse_eq_6 time elapsed: 0h 52m 21.71s platform=CUDA
+  step=reverse_neq_6 time elapsed: 0h 53m 7.05s platform=CUDA
+round=7 platform=CUDA
+  step=forward_eq_7 time elapsed: 0h 56m 1.48s platform=CUDA
+  step=forward_neq_7 time elapsed: 0h 56m 46.77s platform=CUDA
+  step=reverse_eq_7 time elapsed: 0h 59m 51.40s platform=CUDA
+  step=reverse_neq_7 time elapsed: 1h 0m 39.15s platform=CUDA
+round=8 platform=CUDA
+  step=forward_eq_8 time elapsed: 1h 3m 44.42s platform=CUDA
+  step=forward_neq_8 time elapsed: 1h 4m 29.70s platform=CUDA
+  step=reverse_eq_8 time elapsed: 1h 7m 24.07s platform=CUDA
+  step=reverse_neq_8 time elapsed: 1h 8m 9.34s platform=CUDA
+round=9 platform=CUDA
+  step=forward_eq_9 time elapsed: 1h 11m 14.12s platform=CUDA
+  step=forward_neq_9 time elapsed: 1h 12m 2.10s platform=CUDA
+  step=reverse_eq_9 time elapsed: 1h 15m 8.32s platform=CUDA
+  step=reverse_neq_9 time elapsed: 1h 15m 55.99s platform=CUDA
+round=10 platform=CUDA
+  step=forward_eq_10 time elapsed: 1h 19m 3.31s platform=CUDA
+  step=forward_neq_10 time elapsed: 1h 19m 50.86s platform=CUDA
+  step=reverse_eq_10 time elapsed: 1h 22m 45.97s platform=CUDA
+  step=reverse_neq_10 time elapsed: 1h 23m 31.38s platform=CUDA
+round=11 platform=CUDA
+  step=forward_eq_11 time elapsed: 1h 26m 26.02s platform=CUDA
+  step=forward_neq_11 time elapsed: 1h 27m 11.48s platform=CUDA
+  step=reverse_eq_11 time elapsed: 1h 30m 5.72s platform=CUDA
+  step=reverse_neq_11 time elapsed: 1h 30m 51.00s platform=CUDA
+round=12 platform=CUDA
+  step=forward_eq_12 time elapsed: 1h 33m 45.74s platform=CUDA
+  step=forward_neq_12 time elapsed: 1h 34m 31.25s platform=CUDA
+  step=reverse_eq_12 time elapsed: 1h 37m 34.29s platform=CUDA
+  step=reverse_neq_12 time elapsed: 1h 38m 22.34s platform=CUDA
+round=13 platform=CUDA
+  step=forward_eq_13 time elapsed: 1h 41m 27.28s platform=CUDA
+  step=forward_neq_13 time elapsed: 1h 42m 14.23s platform=CUDA
+  step=reverse_eq_13 time elapsed: 1h 45m 15.28s platform=CUDA
+  step=reverse_neq_13 time elapsed: 1h 46m 1.57s platform=CUDA
+round=14 platform=CUDA
+  step=forward_eq_14 time elapsed: 1h 49m 6.89s platform=CUDA
+  step=forward_neq_14 time elapsed: 1h 49m 54.10s platform=CUDA
+  step=reverse_eq_14 time elapsed: 1h 52m 58.74s platform=CUDA
+  step=reverse_neq_14 time elapsed: 1h 53m 45.78s platform=CUDA
+round=15 platform=CUDA
+  step=forward_eq_15 time elapsed: 1h 56m 50.53s platform=CUDA
+  step=forward_neq_15 time elapsed: 1h 57m 37.64s platform=CUDA
+  step=reverse_eq_15 time elapsed: 2h 0m 34.07s platform=CUDA
+  step=reverse_neq_15 time elapsed: 2h 1m 19.58s platform=CUDA
+round=16 platform=CUDA
+  step=forward_eq_16 time elapsed: 2h 4m 14.08s platform=CUDA
+  step=forward_neq_16 time elapsed: 2h 4m 59.34s platform=CUDA
+  step=reverse_eq_16 time elapsed: 2h 7m 53.92s platform=CUDA
+  step=reverse_neq_16 time elapsed: 2h 8m 39.15s platform=CUDA
+round=17 platform=CUDA
+  step=forward_eq_17 time elapsed: 2h 11m 33.18s platform=CUDA
+  step=forward_neq_17 time elapsed: 2h 12m 18.38s platform=CUDA
+  step=reverse_eq_17 time elapsed: 2h 15m 12.68s platform=CUDA
+  step=reverse_neq_17 time elapsed: 2h 15m 57.97s platform=CUDA
+round=18 platform=CUDA
+  step=forward_eq_18 time elapsed: 2h 18m 52.01s platform=CUDA
+  step=forward_neq_18 time elapsed: 2h 19m 37.34s platform=CUDA
+  step=reverse_eq_18 time elapsed: 2h 22m 31.68s platform=CUDA
+  step=reverse_neq_18 time elapsed: 2h 23m 17.16s platform=CUDA
+round=19 platform=CUDA
+  step=forward_eq_19 time elapsed: 2h 26m 11.59s platform=CUDA
+  step=forward_neq_19 time elapsed: 2h 26m 56.98s platform=CUDA
+  step=reverse_eq_19 time elapsed: 2h 29m 51.29s platform=CUDA
+  step=reverse_neq_19 time elapsed: 2h 30m 36.57s platform=CUDA
+round=20 platform=CUDA
+  step=forward_eq_20 time elapsed: 2h 33m 30.55s platform=CUDA
+  step=forward_neq_20 time elapsed: 2h 34m 15.74s platform=CUDA
+  step=reverse_eq_20 time elapsed: 2h 37m 10.73s platform=CUDA
+  step=reverse_neq_20 time elapsed: 2h 37m 55.80s platform=CUDA
+round=21 platform=CUDA
+  step=forward_eq_21 time elapsed: 2h 40m 50.30s platform=CUDA
+  step=forward_neq_21 time elapsed: 2h 41m 35.52s platform=CUDA
+  step=reverse_eq_21 time elapsed: 2h 44m 29.99s platform=CUDA
+  step=reverse_neq_21 time elapsed: 2h 45m 15.30s platform=CUDA
+round=22 platform=CUDA
+  step=forward_eq_22 time elapsed: 2h 48m 9.81s platform=CUDA
+  step=forward_neq_22 time elapsed: 2h 48m 55.06s platform=CUDA
+  step=reverse_eq_22 time elapsed: 2h 51m 49.49s platform=CUDA
+  step=reverse_neq_22 time elapsed: 2h 52m 35.20s platform=CUDA
+round=23 platform=CUDA
+  step=forward_eq_23 time elapsed: 2h 55m 29.74s platform=CUDA
+  step=forward_neq_23 time elapsed: 2h 56m 15.12s platform=CUDA
+  step=reverse_eq_23 time elapsed: 2h 59m 9.16s platform=CUDA
+  step=reverse_neq_23 time elapsed: 2h 59m 54.46s platform=CUDA
+round=24 platform=CUDA
+  step=forward_eq_24 time elapsed: 3h 2m 48.64s platform=CUDA
+  step=forward_neq_24 time elapsed: 3h 3m 33.79s platform=CUDA
+  step=reverse_eq_24 time elapsed: 3h 6m 27.90s platform=CUDA
+  step=reverse_neq_24 time elapsed: 3h 7m 13.17s platform=CUDA
+round=25 platform=CUDA
+  step=forward_eq_25 time elapsed: 3h 10m 7.01s platform=CUDA
+  step=forward_neq_25 time elapsed: 3h 10m 51.91s platform=CUDA
+  step=reverse_eq_25 time elapsed: 3h 13m 45.99s platform=CUDA
+  step=reverse_neq_25 time elapsed: 3h 14m 31.34s platform=CUDA
+round=26 platform=CUDA
+  step=forward_eq_26 time elapsed: 3h 17m 25.48s platform=CUDA
+  step=forward_neq_26 time elapsed: 3h 18m 10.86s platform=CUDA
+  step=reverse_eq_26 time elapsed: 3h 21m 5.22s platform=CUDA
+  step=reverse_neq_26 time elapsed: 3h 21m 50.22s platform=CUDA
+round=27 platform=CUDA
+  step=forward_eq_27 time elapsed: 3h 24m 44.54s platform=CUDA
+  step=forward_neq_27 time elapsed: 3h 25m 29.81s platform=CUDA
+  step=reverse_eq_27 time elapsed: 3h 28m 24.38s platform=CUDA
+  step=reverse_neq_27 time elapsed: 3h 29m 9.64s platform=CUDA
+round=28 platform=CUDA
+  step=forward_eq_28 time elapsed: 3h 32m 3.97s platform=CUDA
+  step=forward_neq_28 time elapsed: 3h 32m 49.08s platform=CUDA
+  step=reverse_eq_28 time elapsed: 3h 35m 43.41s platform=CUDA
+  step=reverse_neq_28 time elapsed: 3h 36m 28.86s platform=CUDA
+round=29 platform=CUDA
+  step=forward_eq_29 time elapsed: 3h 39m 23.39s platform=CUDA
+  step=forward_neq_29 time elapsed: 3h 40m 8.80s platform=CUDA
+  step=reverse_eq_29 time elapsed: 3h 43m 8.27s platform=CUDA
+  step=reverse_neq_29 time elapsed: 3h 43m 53.21s platform=CUDA
+round=30 platform=CUDA
+  step=forward_eq_30 time elapsed: 3h 46m 49.89s platform=CUDA
+  step=forward_neq_30 time elapsed: 3h 47m 34.31s platform=CUDA
+  step=reverse_eq_30 time elapsed: 3h 50m 28.86s platform=CUDA
+  step=reverse_neq_30 time elapsed: 3h 51m 13.25s platform=CUDA
+round=31 platform=CUDA
+  step=forward_eq_31 time elapsed: 3h 54m 7.91s platform=CUDA
+  step=forward_neq_31 time elapsed: 3h 54m 52.24s platform=CUDA
+  step=reverse_eq_31 time elapsed: 3h 57m 46.73s platform=CUDA
+  step=reverse_neq_31 time elapsed: 3h 58m 31.19s platform=CUDA
+round=32 platform=CUDA
+  step=forward_eq_32 time elapsed: 4h 1m 25.66s platform=CUDA
+  step=forward_neq_32 time elapsed: 4h 2m 9.96s platform=CUDA
+  step=reverse_eq_32 time elapsed: 4h 5m 4.40s platform=CUDA
+  step=reverse_neq_32 time elapsed: 4h 5m 48.78s platform=CUDA
+round=33 platform=CUDA
+  step=forward_eq_33 time elapsed: 4h 8m 43.75s platform=CUDA
+  step=forward_neq_33 time elapsed: 4h 9m 28.28s platform=CUDA
+  step=reverse_eq_33 time elapsed: 4h 12m 23.01s platform=CUDA
+  step=reverse_neq_33 time elapsed: 4h 13m 7.53s platform=CUDA
+round=34 platform=CUDA
+  step=forward_eq_34 time elapsed: 4h 16m 2.79s platform=CUDA
+  step=forward_neq_34 time elapsed: 4h 16m 47.28s platform=CUDA
+  step=reverse_eq_34 time elapsed: 4h 19m 42.25s platform=CUDA
+  step=reverse_neq_34 time elapsed: 4h 20m 26.77s platform=CUDA
+round=35 platform=CUDA
+  step=forward_eq_35 time elapsed: 4h 23m 21.99s platform=CUDA
+  step=forward_neq_35 time elapsed: 4h 24m 6.56s platform=CUDA
+  step=reverse_eq_35 time elapsed: 4h 27m 1.26s platform=CUDA
+  step=reverse_neq_35 time elapsed: 4h 27m 45.63s platform=CUDA
+round=36 platform=CUDA
+  step=forward_eq_36 time elapsed: 4h 30m 40.04s platform=CUDA
+  step=forward_neq_36 time elapsed: 4h 31m 24.52s platform=CUDA
+  step=reverse_eq_36 time elapsed: 4h 34m 19.41s platform=CUDA
+  step=reverse_neq_36 time elapsed: 4h 35m 3.81s platform=CUDA
+round=37 platform=CUDA
+  step=forward_eq_37 time elapsed: 4h 37m 58.13s platform=CUDA
+  step=forward_neq_37 time elapsed: 4h 38m 42.56s platform=CUDA
+  step=reverse_eq_37 time elapsed: 4h 41m 36.95s platform=CUDA
+  step=reverse_neq_37 time elapsed: 4h 42m 21.33s platform=CUDA
+round=38 platform=CUDA
+  step=forward_eq_38 time elapsed: 4h 45m 16.10s platform=CUDA
+  step=forward_neq_38 time elapsed: 4h 46m 0.46s platform=CUDA
+  step=reverse_eq_38 time elapsed: 4h 48m 54.88s platform=CUDA
+  step=reverse_neq_38 time elapsed: 4h 49m 39.15s platform=CUDA
+round=39 platform=CUDA
+  step=forward_eq_39 time elapsed: 4h 52m 33.31s platform=CUDA
+  step=forward_neq_39 time elapsed: 4h 53m 17.95s platform=CUDA
+  step=reverse_eq_39 time elapsed: 4h 56m 21.29s platform=CUDA
+  step=reverse_neq_39 time elapsed: 4h 57m 6.71s platform=CUDA
+round=40 platform=CUDA
+  step=forward_eq_40 time elapsed: 5h 0m 5.38s platform=CUDA
+  step=forward_neq_40 time elapsed: 5h 0m 50.51s platform=CUDA
+  step=reverse_eq_40 time elapsed: 5h 3m 52.20s platform=CUDA
+  step=reverse_neq_40 time elapsed: 5h 4m 39.22s platform=CUDA
+round=41 platform=CUDA
+  step=forward_eq_41 time elapsed: 5h 7m 44.86s platform=CUDA
+  step=forward_neq_41 time elapsed: 5h 8m 32.28s platform=CUDA
+  step=reverse_eq_41 time elapsed: 5h 11m 37.42s platform=CUDA
+  step=reverse_neq_41 time elapsed: 5h 12m 22.96s platform=CUDA
+round=42 platform=CUDA
+  step=forward_eq_42 time elapsed: 5h 15m 21.76s platform=CUDA
+  step=forward_neq_42 time elapsed: 5h 16m 7.43s platform=CUDA
+  step=reverse_eq_42 time elapsed: 5h 19m 9.17s platform=CUDA
+  step=reverse_neq_42 time elapsed: 5h 19m 57.03s platform=CUDA
+round=43 platform=CUDA
+  step=forward_eq_43 time elapsed: 5h 23m 1.50s platform=CUDA
+  step=forward_neq_43 time elapsed: 5h 23m 47.91s platform=CUDA
+  step=reverse_eq_43 time elapsed: 5h 26m 50.71s platform=CUDA
+  step=reverse_neq_43 time elapsed: 5h 27m 37.57s platform=CUDA
+round=44 platform=CUDA
+  step=forward_eq_44 time elapsed: 5h 30m 38.43s platform=CUDA
+  step=forward_neq_44 time elapsed: 5h 31m 23.84s platform=CUDA
+  step=reverse_eq_44 time elapsed: 5h 34m 23.99s platform=CUDA
+  step=reverse_neq_44 time elapsed: 5h 35m 8.59s platform=CUDA
+round=45 platform=CUDA
+  step=forward_eq_45 time elapsed: 5h 38m 6.14s platform=CUDA
+  step=forward_neq_45 time elapsed: 5h 38m 51.80s platform=CUDA
+  step=reverse_eq_45 time elapsed: 5h 41m 49.47s platform=CUDA
+  step=reverse_neq_45 time elapsed: 5h 42m 34.78s platform=CUDA
+round=46 platform=CUDA
+  step=forward_eq_46 time elapsed: 5h 45m 33.15s platform=CUDA
+  step=forward_neq_46 time elapsed: 5h 46m 19.20s platform=CUDA
+  step=reverse_eq_46 time elapsed: 5h 49m 17.09s platform=CUDA
+  step=reverse_neq_46 time elapsed: 5h 50m 1.64s platform=CUDA
+round=47 platform=CUDA
+  step=forward_eq_47 time elapsed: 5h 53m 0.75s platform=CUDA
+  step=forward_neq_47 time elapsed: 5h 53m 46.25s platform=CUDA
+  step=reverse_eq_47 time elapsed: 5h 56m 43.23s platform=CUDA
+  step=reverse_neq_47 time elapsed: 5h 57m 28.88s platform=CUDA
+round=48 platform=CUDA
+  step=forward_eq_48 time elapsed: 6h 0m 25.84s platform=CUDA
+  step=forward_neq_48 time elapsed: 6h 1m 10.83s platform=CUDA
+  step=reverse_eq_48 time elapsed: 6h 4m 10.75s platform=CUDA
+  step=reverse_neq_48 time elapsed: 6h 4m 55.99s platform=CUDA
+round=49 platform=CUDA
+  step=forward_eq_49 time elapsed: 6h 7m 55.43s platform=CUDA
+  step=forward_neq_49 time elapsed: 6h 8m 40.81s platform=CUDA
+  step=reverse_eq_49 time elapsed: 6h 11m 38.56s platform=CUDA
+  step=reverse_neq_49 time elapsed: 6h 12m 24.44s platform=CUDA
+round=50 platform=CUDA
+  step=forward_eq_50 time elapsed: 6h 15m 24.58s platform=CUDA
+  step=forward_neq_50 time elapsed: 6h 16m 13.05s platform=CUDA
+  step=reverse_eq_50 time elapsed: 6h 19m 12.59s platform=CUDA
+  step=reverse_neq_50 time elapsed: 6h 19m 58.34s platform=CUDA
+round=51 platform=CUDA
+  step=forward_eq_51 time elapsed: 6h 22m 53.82s platform=CUDA
+  step=forward_neq_51 time elapsed: 6h 23m 38.14s platform=CUDA
+  step=reverse_eq_51 time elapsed: 6h 26m 32.67s platform=CUDA
+  step=reverse_neq_51 time elapsed: 6h 27m 16.42s platform=CUDA
+round=52 platform=CUDA
+  step=forward_eq_52 time elapsed: 6h 30m 7.70s platform=CUDA
+  step=forward_neq_52 time elapsed: 6h 30m 51.30s platform=CUDA
+  step=reverse_eq_52 time elapsed: 6h 33m 42.65s platform=CUDA
+  step=reverse_neq_52 time elapsed: 6h 34m 26.20s platform=CUDA
+round=53 platform=CUDA
+  step=forward_eq_53 time elapsed: 6h 37m 17.44s platform=CUDA
+  step=forward_neq_53 time elapsed: 6h 38m 1.08s platform=CUDA
+  step=reverse_eq_53 time elapsed: 6h 40m 52.37s platform=CUDA
+  step=reverse_neq_53 time elapsed: 6h 41m 35.90s platform=CUDA
+round=54 platform=CUDA
+  step=forward_eq_54 time elapsed: 6h 44m 27.35s platform=CUDA
+  step=forward_neq_54 time elapsed: 6h 45m 10.89s platform=CUDA
+  step=reverse_eq_54 time elapsed: 6h 48m 2.02s platform=CUDA
+  step=reverse_neq_54 time elapsed: 6h 48m 45.57s platform=CUDA
+round=55 platform=CUDA
+  step=forward_eq_55 time elapsed: 6h 51m 36.71s platform=CUDA
+  step=forward_neq_55 time elapsed: 6h 52m 20.24s platform=CUDA
+  step=reverse_eq_55 time elapsed: 6h 55m 11.56s platform=CUDA
+  step=reverse_neq_55 time elapsed: 6h 55m 55.17s platform=CUDA
+round=56 platform=CUDA
+  step=forward_eq_56 time elapsed: 6h 58m 46.31s platform=CUDA
+  step=forward_neq_56 time elapsed: 6h 59m 29.94s platform=CUDA
+  step=reverse_eq_56 time elapsed: 7h 2m 24.07s platform=CUDA
+  step=reverse_neq_56 time elapsed: 7h 3m 9.54s platform=CUDA
+round=57 platform=CUDA
+  step=forward_eq_57 time elapsed: 7h 6m 7.32s platform=CUDA
+  step=forward_neq_57 time elapsed: 7h 6m 52.64s platform=CUDA
+  step=reverse_eq_57 time elapsed: 7h 9m 48.70s platform=CUDA
+  step=reverse_neq_57 time elapsed: 7h 10m 33.04s platform=CUDA
+round=58 platform=CUDA
+  step=forward_eq_58 time elapsed: 7h 13m 31.38s platform=CUDA
+  step=forward_neq_58 time elapsed: 7h 14m 17.11s platform=CUDA
+  step=reverse_eq_58 time elapsed: 7h 17m 19.55s platform=CUDA
+  step=reverse_neq_58 time elapsed: 7h 18m 6.08s platform=CUDA
+round=59 platform=CUDA
+  step=forward_eq_59 time elapsed: 7h 21m 6.12s platform=CUDA
+  step=forward_neq_59 time elapsed: 7h 21m 52.43s platform=CUDA
+  step=reverse_eq_59 time elapsed: 7h 24m 49.88s platform=CUDA
+  step=reverse_neq_59 time elapsed: 7h 25m 36.90s platform=CUDA
+round=60 platform=CUDA
+  step=forward_eq_60 time elapsed: 7h 28m 33.76s platform=CUDA
+  step=forward_neq_60 time elapsed: 7h 29m 18.53s platform=CUDA
+  step=reverse_eq_60 time elapsed: 7h 32m 14.31s platform=CUDA
+  step=reverse_neq_60 time elapsed: 7h 32m 59.64s platform=CUDA
+round=61 platform=CUDA
+  step=forward_eq_61 time elapsed: 7h 35m 54.93s platform=CUDA
+  step=forward_neq_61 time elapsed: 7h 36m 39.41s platform=CUDA
+  step=reverse_eq_61 time elapsed: 7h 39m 37.42s platform=CUDA
+  step=reverse_neq_61 time elapsed: 7h 40m 21.79s platform=CUDA
+round=62 platform=CUDA
+  step=forward_eq_62 time elapsed: 7h 43m 18.30s platform=CUDA
+  step=forward_neq_62 time elapsed: 7h 44m 3.38s platform=CUDA
+  step=reverse_eq_62 time elapsed: 7h 47m 1.02s platform=CUDA
+  step=reverse_neq_62 time elapsed: 7h 47m 47.85s platform=CUDA
+round=63 platform=CUDA
+  step=forward_eq_63 time elapsed: 7h 50m 50.46s platform=CUDA
+  step=forward_neq_63 time elapsed: 7h 51m 36.59s platform=CUDA
+  step=reverse_eq_63 time elapsed: 7h 54m 35.72s platform=CUDA
+  step=reverse_neq_63 time elapsed: 7h 55m 20.68s platform=CUDA
+round=64 platform=CUDA
+  step=forward_eq_64 time elapsed: 7h 58m 18.77s platform=CUDA
+  step=forward_neq_64 time elapsed: 7h 59m 3.85s platform=CUDA
+  step=reverse_eq_64 time elapsed: 8h 1m 59.48s platform=CUDA
+  step=reverse_neq_64 time elapsed: 8h 2m 44.23s platform=CUDA
+round=65 platform=CUDA
+  step=forward_eq_65 time elapsed: 8h 5m 47.03s platform=CUDA
+  step=forward_neq_65 time elapsed: 8h 6m 35.40s platform=CUDA
+  step=reverse_eq_65 time elapsed: 8h 9m 35.85s platform=CUDA
+  step=reverse_neq_65 time elapsed: 8h 10m 20.80s platform=CUDA
+round=66 platform=CUDA
+  step=forward_eq_66 time elapsed: 8h 13m 21.16s platform=CUDA
+  step=forward_neq_66 time elapsed: 8h 14m 6.42s platform=CUDA
+  step=reverse_eq_66 time elapsed: 8h 17m 7.08s platform=CUDA
+  step=reverse_neq_66 time elapsed: 8h 17m 51.28s platform=CUDA
+round=67 platform=CUDA
+  step=forward_eq_67 time elapsed: 8h 20m 51.78s platform=CUDA
+  step=forward_neq_67 time elapsed: 8h 21m 36.21s platform=CUDA
+  step=reverse_eq_67 time elapsed: 8h 24m 37.03s platform=CUDA
+  step=reverse_neq_67 time elapsed: 8h 25m 20.55s platform=CUDA
+round=68 platform=CUDA
+  step=forward_eq_68 time elapsed: 8h 28m 11.92s platform=CUDA
+  step=forward_neq_68 time elapsed: 8h 28m 55.45s platform=CUDA
+  step=reverse_eq_68 time elapsed: 8h 31m 46.91s platform=CUDA
+  step=reverse_neq_68 time elapsed: 8h 32m 30.53s platform=CUDA
+round=69 platform=CUDA
+  step=forward_eq_69 time elapsed: 8h 35m 22.06s platform=CUDA
+  step=forward_neq_69 time elapsed: 8h 36m 5.68s platform=CUDA
+  step=reverse_eq_69 time elapsed: 8h 38m 57.35s platform=CUDA
+  step=reverse_neq_69 time elapsed: 8h 39m 40.97s platform=CUDA
+round=70 platform=CUDA
+  step=forward_eq_70 time elapsed: 8h 42m 32.27s platform=CUDA
+  step=forward_neq_70 time elapsed: 8h 43m 15.84s platform=CUDA
+  step=reverse_eq_70 time elapsed: 8h 46m 7.08s platform=CUDA
+  step=reverse_neq_70 time elapsed: 8h 46m 50.71s platform=CUDA
+round=71 platform=CUDA
+  step=forward_eq_71 time elapsed: 8h 49m 42.04s platform=CUDA
+  step=forward_neq_71 time elapsed: 8h 50m 25.63s platform=CUDA
+  step=reverse_eq_71 time elapsed: 8h 53m 17.08s platform=CUDA
+  step=reverse_neq_71 time elapsed: 8h 54m 0.63s platform=CUDA
+round=72 platform=CUDA
+  step=forward_eq_72 time elapsed: 8h 56m 52.36s platform=CUDA
+  step=forward_neq_72 time elapsed: 8h 57m 35.88s platform=CUDA
+  step=reverse_eq_72 time elapsed: 9h 0m 27.22s platform=CUDA
+  step=reverse_neq_72 time elapsed: 9h 1m 10.83s platform=CUDA
+round=73 platform=CUDA
+  step=forward_eq_73 time elapsed: 9h 4m 2.17s platform=CUDA
+  step=forward_neq_73 time elapsed: 9h 4m 45.77s platform=CUDA
+  step=reverse_eq_73 time elapsed: 9h 7m 36.84s platform=CUDA
+  step=reverse_neq_73 time elapsed: 9h 8m 20.38s platform=CUDA
+round=74 platform=CUDA
+  step=forward_eq_74 time elapsed: 9h 11m 11.71s platform=CUDA
+  step=forward_neq_74 time elapsed: 9h 11m 55.30s platform=CUDA
+  step=reverse_eq_74 time elapsed: 9h 14m 46.35s platform=CUDA
+  step=reverse_neq_74 time elapsed: 9h 15m 29.80s platform=CUDA
+round=75 platform=CUDA
+  step=forward_eq_75 time elapsed: 9h 18m 20.92s platform=CUDA
+  step=forward_neq_75 time elapsed: 9h 19m 4.47s platform=CUDA
+  step=reverse_eq_75 time elapsed: 9h 21m 55.80s platform=CUDA
+  step=reverse_neq_75 time elapsed: 9h 22m 39.34s platform=CUDA
+round=76 platform=CUDA
+  step=forward_eq_76 time elapsed: 9h 25m 30.37s platform=CUDA
+  step=forward_neq_76 time elapsed: 9h 26m 13.91s platform=CUDA
+  step=reverse_eq_76 time elapsed: 9h 29m 5.08s platform=CUDA
+  step=reverse_neq_76 time elapsed: 9h 29m 48.57s platform=CUDA
+round=77 platform=CUDA
+  step=forward_eq_77 time elapsed: 9h 32m 39.64s platform=CUDA
+  step=forward_neq_77 time elapsed: 9h 33m 23.16s platform=CUDA
+  step=reverse_eq_77 time elapsed: 9h 36m 14.33s platform=CUDA
+  step=reverse_neq_77 time elapsed: 9h 36m 57.92s platform=CUDA
+round=78 platform=CUDA
+  step=forward_eq_78 time elapsed: 9h 39m 49.35s platform=CUDA
+  step=forward_neq_78 time elapsed: 9h 40m 32.95s platform=CUDA
+  step=reverse_eq_78 time elapsed: 9h 43m 24.01s platform=CUDA
+  step=reverse_neq_78 time elapsed: 9h 44m 7.57s platform=CUDA
+round=79 platform=CUDA
+  step=forward_eq_79 time elapsed: 9h 46m 59.00s platform=CUDA
+  step=forward_neq_79 time elapsed: 9h 47m 42.62s platform=CUDA
+  step=reverse_eq_79 time elapsed: 9h 50m 33.43s platform=CUDA
+  step=reverse_neq_79 time elapsed: 9h 51m 16.96s platform=CUDA
+round=80 platform=CUDA
+  step=forward_eq_80 time elapsed: 9h 54m 7.99s platform=CUDA
+  step=forward_neq_80 time elapsed: 9h 54m 51.52s platform=CUDA
+  step=reverse_eq_80 time elapsed: 9h 57m 42.27s platform=CUDA
+  step=reverse_neq_80 time elapsed: 9h 58m 25.85s platform=CUDA
+round=81 platform=CUDA
+  step=forward_eq_81 time elapsed: 10h 1m 16.72s platform=CUDA
+  step=forward_neq_81 time elapsed: 10h 2m 0.24s platform=CUDA
+  step=reverse_eq_81 time elapsed: 10h 4m 51.26s platform=CUDA
+  step=reverse_neq_81 time elapsed: 10h 5m 34.70s platform=CUDA
+round=82 platform=CUDA
+  step=forward_eq_82 time elapsed: 10h 8m 25.81s platform=CUDA
+  step=forward_neq_82 time elapsed: 10h 9m 9.27s platform=CUDA
+  step=reverse_eq_82 time elapsed: 10h 12m 0.36s platform=CUDA
+  step=reverse_neq_82 time elapsed: 10h 12m 43.93s platform=CUDA
+round=83 platform=CUDA
+  step=forward_eq_83 time elapsed: 10h 15m 35.06s platform=CUDA
+  step=forward_neq_83 time elapsed: 10h 16m 18.55s platform=CUDA
+  step=reverse_eq_83 time elapsed: 10h 19m 9.61s platform=CUDA
+  step=reverse_neq_83 time elapsed: 10h 19m 53.10s platform=CUDA
+round=84 platform=CUDA
+  step=forward_eq_84 time elapsed: 10h 22m 44.13s platform=CUDA
+  step=forward_neq_84 time elapsed: 10h 23m 27.63s platform=CUDA
+  step=reverse_eq_84 time elapsed: 10h 26m 18.76s platform=CUDA
+  step=reverse_neq_84 time elapsed: 10h 27m 2.22s platform=CUDA
+round=85 platform=CUDA
+  step=forward_eq_85 time elapsed: 10h 29m 53.48s platform=CUDA
+  step=forward_neq_85 time elapsed: 10h 30m 36.97s platform=CUDA
+  step=reverse_eq_85 time elapsed: 10h 33m 28.21s platform=CUDA
+  step=reverse_neq_85 time elapsed: 10h 34m 11.79s platform=CUDA
+round=86 platform=CUDA
+  step=forward_eq_86 time elapsed: 10h 37m 3.00s platform=CUDA
+  step=forward_neq_86 time elapsed: 10h 37m 46.53s platform=CUDA
+  step=reverse_eq_86 time elapsed: 10h 40m 37.47s platform=CUDA
+  step=reverse_neq_86 time elapsed: 10h 41m 21.05s platform=CUDA
+round=87 platform=CUDA
+  step=forward_eq_87 time elapsed: 10h 44m 12.17s platform=CUDA
+  step=forward_neq_87 time elapsed: 10h 44m 55.76s platform=CUDA
+  step=reverse_eq_87 time elapsed: 10h 47m 46.71s platform=CUDA
+  step=reverse_neq_87 time elapsed: 10h 48m 30.31s platform=CUDA
+round=88 platform=CUDA
+  step=forward_eq_88 time elapsed: 10h 51m 21.53s platform=CUDA
+  step=forward_neq_88 time elapsed: 10h 52m 5.07s platform=CUDA
+  step=reverse_eq_88 time elapsed: 10h 54m 56.53s platform=CUDA
+  step=reverse_neq_88 time elapsed: 10h 55m 40.12s platform=CUDA
+round=89 platform=CUDA
+  step=forward_eq_89 time elapsed: 10h 58m 31.21s platform=CUDA
+  step=forward_neq_89 time elapsed: 10h 59m 14.76s platform=CUDA
+  step=reverse_eq_89 time elapsed: 11h 2m 5.60s platform=CUDA
+  step=reverse_neq_89 time elapsed: 11h 2m 48.72s platform=CUDA
+round=90 platform=CUDA
+  step=forward_eq_90 time elapsed: 11h 5m 39.79s platform=CUDA
+  step=forward_neq_90 time elapsed: 11h 6m 23.38s platform=CUDA
+  step=reverse_eq_90 time elapsed: 11h 9m 14.06s platform=CUDA
+  step=reverse_neq_90 time elapsed: 11h 9m 57.59s platform=CUDA
+round=91 platform=CUDA
+  step=forward_eq_91 time elapsed: 11h 12m 48.84s platform=CUDA
+  step=forward_neq_91 time elapsed: 11h 13m 32.41s platform=CUDA
+  step=reverse_eq_91 time elapsed: 11h 16m 23.44s platform=CUDA
+  step=reverse_neq_91 time elapsed: 11h 17m 6.96s platform=CUDA
+round=92 platform=CUDA
+  step=forward_eq_92 time elapsed: 11h 19m 57.99s platform=CUDA
+  step=forward_neq_92 time elapsed: 11h 20m 41.53s platform=CUDA
+  step=reverse_eq_92 time elapsed: 11h 23m 32.86s platform=CUDA
+  step=reverse_neq_92 time elapsed: 11h 24m 16.47s platform=CUDA
+round=93 platform=CUDA
+  step=forward_eq_93 time elapsed: 11h 27m 7.97s platform=CUDA
+  step=forward_neq_93 time elapsed: 11h 27m 51.61s platform=CUDA
+  step=reverse_eq_93 time elapsed: 11h 30m 42.92s platform=CUDA
+  step=reverse_neq_93 time elapsed: 11h 31m 26.47s platform=CUDA
+round=94 platform=CUDA
+  step=forward_eq_94 time elapsed: 11h 34m 18.02s platform=CUDA
+  step=forward_neq_94 time elapsed: 11h 35m 1.49s platform=CUDA
+  step=reverse_eq_94 time elapsed: 11h 37m 52.47s platform=CUDA
+  step=reverse_neq_94 time elapsed: 11h 38m 36.00s platform=CUDA
+round=95 platform=CUDA
+  step=forward_eq_95 time elapsed: 11h 41m 27.26s platform=CUDA
+  step=forward_neq_95 time elapsed: 11h 42m 10.75s platform=CUDA
+  step=reverse_eq_95 time elapsed: 11h 45m 2.06s platform=CUDA
+  step=reverse_neq_95 time elapsed: 11h 45m 45.55s platform=CUDA
+round=96 platform=CUDA
+  step=forward_eq_96 time elapsed: 11h 48m 36.93s platform=CUDA
+  step=forward_neq_96 time elapsed: 11h 49m 20.54s platform=CUDA
+  step=reverse_eq_96 time elapsed: 11h 52m 12.01s platform=CUDA
+  step=reverse_neq_96 time elapsed: 11h 52m 55.69s platform=CUDA
+round=97 platform=CUDA
+  step=forward_eq_97 time elapsed: 11h 55m 46.89s platform=CUDA
+  step=forward_neq_97 time elapsed: 11h 56m 30.50s platform=CUDA
+  step=reverse_eq_97 time elapsed: 11h 59m 21.75s platform=CUDA
+  step=reverse_neq_97 time elapsed: 12h 0m 5.29s platform=CUDA
+round=98 platform=CUDA
+  step=forward_eq_98 time elapsed: 12h 2m 56.61s platform=CUDA
+  step=forward_neq_98 time elapsed: 12h 3m 40.18s platform=CUDA
+  step=reverse_eq_98 time elapsed: 12h 6m 30.97s platform=CUDA
+  step=reverse_neq_98 time elapsed: 12h 7m 14.59s platform=CUDA
+round=99 platform=CUDA
+  step=forward_eq_99 time elapsed: 12h 10m 5.73s platform=CUDA
+  step=forward_neq_99 time elapsed: 12h 10m 49.33s platform=CUDA
+  step=reverse_eq_99 time elapsed: 12h 13m 40.58s platform=CUDA
+  step=reverse_neq_99 time elapsed: 12h 14m 24.03s platform=CUDA
+round=100 platform=CUDA
+  step=forward_eq_100 time elapsed: 12h 17m 15.02s platform=CUDA
+  step=forward_neq_100 time elapsed: 12h 17m 58.53s platform=CUDA
+  step=reverse_eq_100 time elapsed: 12h 20m 49.59s platform=CUDA
+  step=reverse_neq_100 time elapsed: 12h 21m 33.16s platform=CUDA
+round=101 platform=CUDA
+  step=forward_eq_101 time elapsed: 12h 24m 24.16s platform=CUDA
+  step=forward_neq_101 time elapsed: 12h 25m 7.70s platform=CUDA
+  step=reverse_eq_101 time elapsed: 12h 27m 58.96s platform=CUDA
+  step=reverse_neq_101 time elapsed: 12h 28m 42.45s platform=CUDA
+round=102 platform=CUDA
+  step=forward_eq_102 time elapsed: 12h 31m 33.42s platform=CUDA
+  step=forward_neq_102 time elapsed: 12h 32m 16.95s platform=CUDA
+  step=reverse_eq_102 time elapsed: 12h 35m 7.95s platform=CUDA
+  step=reverse_neq_102 time elapsed: 12h 35m 51.41s platform=CUDA
+round=103 platform=CUDA
+  step=forward_eq_103 time elapsed: 12h 38m 42.42s platform=CUDA
+  step=forward_neq_103 time elapsed: 12h 39m 25.94s platform=CUDA
+  step=reverse_eq_103 time elapsed: 12h 42m 16.86s platform=CUDA
+  step=reverse_neq_103 time elapsed: 12h 43m 0.40s platform=CUDA
+round=104 platform=CUDA
+  step=forward_eq_104 time elapsed: 12h 45m 51.48s platform=CUDA
+  step=forward_neq_104 time elapsed: 12h 46m 35.04s platform=CUDA
+  step=reverse_eq_104 time elapsed: 12h 49m 26.00s platform=CUDA
+  step=reverse_neq_104 time elapsed: 12h 50m 9.45s platform=CUDA
+round=105 platform=CUDA
+  step=forward_eq_105 time elapsed: 12h 53m 0.46s platform=CUDA
+  step=forward_neq_105 time elapsed: 12h 53m 43.84s platform=CUDA
+  step=reverse_eq_105 time elapsed: 12h 56m 34.71s platform=CUDA
+  step=reverse_neq_105 time elapsed: 12h 57m 18.22s platform=CUDA
+round=106 platform=CUDA
+  step=forward_eq_106 time elapsed: 13h 0m 9.31s platform=CUDA
+  step=forward_neq_106 time elapsed: 13h 0m 52.73s platform=CUDA
+  step=reverse_eq_106 time elapsed: 13h 3m 43.69s platform=CUDA
+  step=reverse_neq_106 time elapsed: 13h 4m 27.05s platform=CUDA
+round=107 platform=CUDA
+  step=forward_eq_107 time elapsed: 13h 7m 18.00s platform=CUDA
+  step=forward_neq_107 time elapsed: 13h 8m 1.50s platform=CUDA
+  step=reverse_eq_107 time elapsed: 13h 10m 52.49s platform=CUDA
+  step=reverse_neq_107 time elapsed: 13h 11m 35.93s platform=CUDA
+round=108 platform=CUDA
+  step=forward_eq_108 time elapsed: 13h 14m 26.90s platform=CUDA
+  step=forward_neq_108 time elapsed: 13h 15m 10.34s platform=CUDA
+  step=reverse_eq_108 time elapsed: 13h 18m 1.09s platform=CUDA
+  step=reverse_neq_108 time elapsed: 13h 18m 44.51s platform=CUDA
+round=109 platform=CUDA
+  step=forward_eq_109 time elapsed: 13h 21m 35.48s platform=CUDA
+  step=forward_neq_109 time elapsed: 13h 22m 18.96s platform=CUDA
+  step=reverse_eq_109 time elapsed: 13h 25m 10.04s platform=CUDA
+  step=reverse_neq_109 time elapsed: 13h 25m 53.52s platform=CUDA
+round=110 platform=CUDA
+  step=forward_eq_110 time elapsed: 13h 28m 44.70s platform=CUDA
+  step=forward_neq_110 time elapsed: 13h 29m 28.22s platform=CUDA
+  step=reverse_eq_110 time elapsed: 13h 32m 19.09s platform=CUDA
+  step=reverse_neq_110 time elapsed: 13h 33m 2.62s platform=CUDA
+round=111 platform=CUDA
+  step=forward_eq_111 time elapsed: 13h 35m 53.91s platform=CUDA
+  step=forward_neq_111 time elapsed: 13h 36m 37.44s platform=CUDA
+  step=reverse_eq_111 time elapsed: 13h 39m 28.48s platform=CUDA
+  step=reverse_neq_111 time elapsed: 13h 40m 12.05s platform=CUDA
+round=112 platform=CUDA
+  step=forward_eq_112 time elapsed: 13h 43m 3.00s platform=CUDA
+  step=forward_neq_112 time elapsed: 13h 43m 46.58s platform=CUDA
+  step=reverse_eq_112 time elapsed: 13h 46m 37.52s platform=CUDA
+  step=reverse_neq_112 time elapsed: 13h 47m 20.77s platform=CUDA
+round=113 platform=CUDA
+  step=forward_eq_113 time elapsed: 13h 50m 11.93s platform=CUDA
+  step=forward_neq_113 time elapsed: 13h 50m 55.56s platform=CUDA
+  step=reverse_eq_113 time elapsed: 13h 53m 46.78s platform=CUDA
+  step=reverse_neq_113 time elapsed: 13h 54m 30.43s platform=CUDA
+round=114 platform=CUDA
+  step=forward_eq_114 time elapsed: 13h 57m 22.01s platform=CUDA
+  step=forward_neq_114 time elapsed: 13h 58m 5.64s platform=CUDA
+  step=reverse_eq_114 time elapsed: 14h 0m 56.84s platform=CUDA
+  step=reverse_neq_114 time elapsed: 14h 1m 40.48s platform=CUDA
+round=115 platform=CUDA
+  step=forward_eq_115 time elapsed: 14h 4m 31.83s platform=CUDA
+  step=forward_neq_115 time elapsed: 14h 5m 15.47s platform=CUDA
+  step=reverse_eq_115 time elapsed: 14h 8m 6.63s platform=CUDA
+  step=reverse_neq_115 time elapsed: 14h 8m 50.20s platform=CUDA
+round=116 platform=CUDA
+  step=forward_eq_116 time elapsed: 14h 11m 41.48s platform=CUDA
+  step=forward_neq_116 time elapsed: 14h 12m 25.10s platform=CUDA
+  step=reverse_eq_116 time elapsed: 14h 15m 16.06s platform=CUDA
+  step=reverse_neq_116 time elapsed: 14h 15m 59.51s platform=CUDA
+round=117 platform=CUDA
+  step=forward_eq_117 time elapsed: 14h 18m 50.64s platform=CUDA
+  step=forward_neq_117 time elapsed: 14h 19m 34.22s platform=CUDA
+  step=reverse_eq_117 time elapsed: 14h 22m 25.16s platform=CUDA
+  step=reverse_neq_117 time elapsed: 14h 23m 8.72s platform=CUDA
+round=118 platform=CUDA
+  step=forward_eq_118 time elapsed: 14h 25m 59.80s platform=CUDA
+  step=forward_neq_118 time elapsed: 14h 26m 43.34s platform=CUDA
+  step=reverse_eq_118 time elapsed: 14h 29m 34.38s platform=CUDA
+  step=reverse_neq_118 time elapsed: 14h 30m 17.89s platform=CUDA
+round=119 platform=CUDA
+  step=forward_eq_119 time elapsed: 14h 33m 9.02s platform=CUDA
+  step=forward_neq_119 time elapsed: 14h 33m 52.51s platform=CUDA
+  step=reverse_eq_119 time elapsed: 14h 36m 43.53s platform=CUDA
+  step=reverse_neq_119 time elapsed: 14h 37m 26.98s platform=CUDA
+round=120 platform=CUDA
+  step=forward_eq_120 time elapsed: 14h 40m 18.22s platform=CUDA
+  step=forward_neq_120 time elapsed: 14h 41m 1.76s platform=CUDA
+  step=reverse_eq_120 time elapsed: 14h 43m 52.99s platform=CUDA
+  step=reverse_neq_120 time elapsed: 14h 44m 36.53s platform=CUDA
+round=121 platform=CUDA
+  step=forward_eq_121 time elapsed: 14h 47m 27.74s platform=CUDA
+  step=forward_neq_121 time elapsed: 14h 48m 11.23s platform=CUDA
+  step=reverse_eq_121 time elapsed: 14h 51m 2.16s platform=CUDA
+  step=reverse_neq_121 time elapsed: 14h 51m 45.68s platform=CUDA
+round=122 platform=CUDA
+  step=forward_eq_122 time elapsed: 14h 54m 36.79s platform=CUDA
+  step=forward_neq_122 time elapsed: 14h 55m 20.26s platform=CUDA
+  step=reverse_eq_122 time elapsed: 14h 58m 11.40s platform=CUDA
+  step=reverse_neq_122 time elapsed: 14h 58m 54.88s platform=CUDA
+round=123 platform=CUDA
+  step=forward_eq_123 time elapsed: 15h 1m 46.15s platform=CUDA
+  step=forward_neq_123 time elapsed: 15h 2m 29.72s platform=CUDA
+  step=reverse_eq_123 time elapsed: 15h 5m 20.70s platform=CUDA
+  step=reverse_neq_123 time elapsed: 15h 6m 4.26s platform=CUDA
+round=124 platform=CUDA
+  step=forward_eq_124 time elapsed: 15h 8m 55.35s platform=CUDA
+  step=forward_neq_124 time elapsed: 15h 9m 38.82s platform=CUDA
+  step=reverse_eq_124 time elapsed: 15h 12m 29.80s platform=CUDA
+  step=reverse_neq_124 time elapsed: 15h 13m 13.20s platform=CUDA
+round=125 platform=CUDA
+  step=forward_eq_125 time elapsed: 15h 16m 4.41s platform=CUDA
+  step=forward_neq_125 time elapsed: 15h 16m 47.94s platform=CUDA
+  step=reverse_eq_125 time elapsed: 15h 19m 39.21s platform=CUDA
+  step=reverse_neq_125 time elapsed: 15h 20m 22.64s platform=CUDA
+round=126 platform=CUDA
+  step=forward_eq_126 time elapsed: 15h 23m 13.41s platform=CUDA
+  step=forward_neq_126 time elapsed: 15h 23m 56.91s platform=CUDA
+  step=reverse_eq_126 time elapsed: 15h 26m 47.72s platform=CUDA
+  step=reverse_neq_126 time elapsed: 15h 27m 31.27s platform=CUDA
+round=127 platform=CUDA
+  step=forward_eq_127 time elapsed: 15h 30m 22.28s platform=CUDA
+  step=forward_neq_127 time elapsed: 15h 31m 5.75s platform=CUDA
+  step=reverse_eq_127 time elapsed: 15h 33m 56.69s platform=CUDA
+  step=reverse_neq_127 time elapsed: 15h 34m 40.17s platform=CUDA
+round=128 platform=CUDA
+  step=forward_eq_128 time elapsed: 15h 37m 31.02s platform=CUDA
+  step=forward_neq_128 time elapsed: 15h 38m 14.52s platform=CUDA
+  step=reverse_eq_128 time elapsed: 15h 41m 5.18s platform=CUDA
+  step=reverse_neq_128 time elapsed: 15h 41m 48.53s platform=CUDA
+round=129 platform=CUDA
+  step=forward_eq_129 time elapsed: 15h 44m 39.78s platform=CUDA
+  step=forward_neq_129 time elapsed: 15h 45m 23.39s platform=CUDA
+  step=reverse_eq_129 time elapsed: 15h 48m 14.16s platform=CUDA
+  step=reverse_neq_129 time elapsed: 15h 48m 57.72s platform=CUDA
+round=130 platform=CUDA
+  step=forward_eq_130 time elapsed: 15h 51m 48.96s platform=CUDA
+  step=forward_neq_130 time elapsed: 15h 52m 32.56s platform=CUDA
+  step=reverse_eq_130 time elapsed: 15h 55m 23.60s platform=CUDA
+  step=reverse_neq_130 time elapsed: 15h 56m 7.11s platform=CUDA
+round=131 platform=CUDA
+  step=forward_eq_131 time elapsed: 15h 58m 58.07s platform=CUDA
+  step=forward_neq_131 time elapsed: 15h 59m 41.58s platform=CUDA
+  step=reverse_eq_131 time elapsed: 16h 2m 32.76s platform=CUDA
+  step=reverse_neq_131 time elapsed: 16h 3m 16.25s platform=CUDA
+round=132 platform=CUDA
+  step=forward_eq_132 time elapsed: 16h 6m 7.09s platform=CUDA
+  step=forward_neq_132 time elapsed: 16h 6m 50.52s platform=CUDA
+  step=reverse_eq_132 time elapsed: 16h 9m 41.58s platform=CUDA
+  step=reverse_neq_132 time elapsed: 16h 10m 25.04s platform=CUDA
+round=133 platform=CUDA
+  step=forward_eq_133 time elapsed: 16h 13m 16.35s platform=CUDA
+  step=forward_neq_133 time elapsed: 16h 13m 59.91s platform=CUDA
+  step=reverse_eq_133 time elapsed: 16h 16m 50.88s platform=CUDA
+  step=reverse_neq_133 time elapsed: 16h 17m 34.38s platform=CUDA
+round=134 platform=CUDA
+  step=forward_eq_134 time elapsed: 16h 20m 25.91s platform=CUDA
+  step=forward_neq_134 time elapsed: 16h 21m 9.36s platform=CUDA
+  step=reverse_eq_134 time elapsed: 16h 24m 0.48s platform=CUDA
+  step=reverse_neq_134 time elapsed: 16h 24m 43.99s platform=CUDA
+round=135 platform=CUDA
+  step=forward_eq_135 time elapsed: 16h 27m 35.00s platform=CUDA
+  step=forward_neq_135 time elapsed: 16h 28m 18.48s platform=CUDA
+  step=reverse_eq_135 time elapsed: 16h 31m 9.60s platform=CUDA
+  step=reverse_neq_135 time elapsed: 16h 31m 53.12s platform=CUDA
+round=136 platform=CUDA
+  step=forward_eq_136 time elapsed: 16h 34m 44.61s platform=CUDA
+  step=forward_neq_136 time elapsed: 16h 35m 28.08s platform=CUDA
+  step=reverse_eq_136 time elapsed: 16h 38m 19.36s platform=CUDA
+  step=reverse_neq_136 time elapsed: 16h 39m 2.88s platform=CUDA
+round=137 platform=CUDA
+  step=forward_eq_137 time elapsed: 16h 41m 53.94s platform=CUDA
+  step=forward_neq_137 time elapsed: 16h 42m 37.45s platform=CUDA
+  step=reverse_eq_137 time elapsed: 16h 45m 28.78s platform=CUDA
+  step=reverse_neq_137 time elapsed: 16h 46m 12.18s platform=CUDA
+round=138 platform=CUDA
+  step=forward_eq_138 time elapsed: 16h 49m 3.25s platform=CUDA
+  step=forward_neq_138 time elapsed: 16h 49m 46.78s platform=CUDA
+  step=reverse_eq_138 time elapsed: 16h 52m 37.76s platform=CUDA
+  step=reverse_neq_138 time elapsed: 16h 53m 21.22s platform=CUDA
+round=139 platform=CUDA
+  step=forward_eq_139 time elapsed: 16h 56m 12.38s platform=CUDA
+  step=forward_neq_139 time elapsed: 16h 56m 55.80s platform=CUDA
+  step=reverse_eq_139 time elapsed: 16h 59m 46.45s platform=CUDA
+  step=reverse_neq_139 time elapsed: 17h 0m 29.92s platform=CUDA
+round=140 platform=CUDA
+  step=forward_eq_140 time elapsed: 17h 3m 21.14s platform=CUDA
+  step=forward_neq_140 time elapsed: 17h 4m 4.67s platform=CUDA
+  step=reverse_eq_140 time elapsed: 17h 6m 55.53s platform=CUDA
+  step=reverse_neq_140 time elapsed: 17h 7m 39.06s platform=CUDA
+round=141 platform=CUDA
+  step=forward_eq_141 time elapsed: 17h 10m 29.82s platform=CUDA
+  step=forward_neq_141 time elapsed: 17h 11m 13.23s platform=CUDA
+  step=reverse_eq_141 time elapsed: 17h 14m 4.07s platform=CUDA
+  step=reverse_neq_141 time elapsed: 17h 14m 47.55s platform=CUDA
+round=142 platform=CUDA
+  step=forward_eq_142 time elapsed: 17h 17m 38.36s platform=CUDA
+  step=forward_neq_142 time elapsed: 17h 18m 21.80s platform=CUDA
+  step=reverse_eq_142 time elapsed: 17h 21m 12.84s platform=CUDA
+  step=reverse_neq_142 time elapsed: 17h 21m 56.39s platform=CUDA
+round=143 platform=CUDA
+  step=forward_eq_143 time elapsed: 17h 24m 47.97s platform=CUDA
+  step=forward_neq_143 time elapsed: 17h 25m 31.56s platform=CUDA
+  step=reverse_eq_143 time elapsed: 17h 28m 22.75s platform=CUDA
+  step=reverse_neq_143 time elapsed: 17h 29m 5.69s platform=CUDA
+round=144 platform=CUDA
+  step=forward_eq_144 time elapsed: 17h 31m 56.55s platform=CUDA
+  step=forward_neq_144 time elapsed: 17h 32m 40.10s platform=CUDA
+  step=reverse_eq_144 time elapsed: 17h 35m 30.95s platform=CUDA
+  step=reverse_neq_144 time elapsed: 17h 36m 14.53s platform=CUDA
+round=145 platform=CUDA
+  step=forward_eq_145 time elapsed: 17h 39m 5.47s platform=CUDA
+  step=forward_neq_145 time elapsed: 17h 39m 49.02s platform=CUDA
+  step=reverse_eq_145 time elapsed: 17h 42m 40.05s platform=CUDA
+  step=reverse_neq_145 time elapsed: 17h 43m 23.51s platform=CUDA
+round=146 platform=CUDA
+  step=forward_eq_146 time elapsed: 17h 46m 14.51s platform=CUDA
+  step=forward_neq_146 time elapsed: 17h 46m 57.93s platform=CUDA
+  step=reverse_eq_146 time elapsed: 17h 49m 48.70s platform=CUDA
+  step=reverse_neq_146 time elapsed: 17h 50m 32.19s platform=CUDA
+round=147 platform=CUDA
+  step=forward_eq_147 time elapsed: 17h 53m 23.05s platform=CUDA
+  step=forward_neq_147 time elapsed: 17h 54m 6.48s platform=CUDA
+  step=reverse_eq_147 time elapsed: 17h 56m 57.11s platform=CUDA
+  step=reverse_neq_147 time elapsed: 17h 57m 40.54s platform=CUDA
+round=148 platform=CUDA
+  step=forward_eq_148 time elapsed: 18h 0m 31.34s platform=CUDA
+  step=forward_neq_148 time elapsed: 18h 1m 14.93s platform=CUDA
+  step=reverse_eq_148 time elapsed: 18h 4m 5.75s platform=CUDA
+  step=reverse_neq_148 time elapsed: 18h 4m 49.27s platform=CUDA
+round=149 platform=CUDA
+  step=forward_eq_149 time elapsed: 18h 7m 39.98s platform=CUDA
+  step=forward_neq_149 time elapsed: 18h 8m 23.46s platform=CUDA
+  step=reverse_eq_149 time elapsed: 18h 11m 14.32s platform=CUDA
+  step=reverse_neq_149 time elapsed: 18h 11m 57.86s platform=CUDA
+round=150 platform=CUDA
+  step=forward_eq_150 time elapsed: 18h 14m 48.77s platform=CUDA
+  step=forward_neq_150 time elapsed: 18h 15m 32.36s platform=CUDA
+  step=reverse_eq_150 time elapsed: 18h 18m 23.47s platform=CUDA
+  step=reverse_neq_150 time elapsed: 18h 19m 7.00s platform=CUDA
+round=151 platform=CUDA
+  step=forward_eq_151 time elapsed: 18h 21m 57.79s platform=CUDA
+  step=forward_neq_151 time elapsed: 18h 22m 41.31s platform=CUDA
+  step=reverse_eq_151 time elapsed: 18h 25m 31.80s platform=CUDA
+  step=reverse_neq_151 time elapsed: 18h 26m 15.19s platform=CUDA
+round=152 platform=CUDA
+  step=forward_eq_152 time elapsed: 18h 29m 5.85s platform=CUDA
+  step=forward_neq_152 time elapsed: 18h 29m 49.19s platform=CUDA
+  step=reverse_eq_152 time elapsed: 18h 32m 40.21s platform=CUDA
+  step=reverse_neq_152 time elapsed: 18h 33m 23.67s platform=CUDA
+round=153 platform=CUDA
+  step=forward_eq_153 time elapsed: 18h 36m 14.61s platform=CUDA
+  step=forward_neq_153 time elapsed: 18h 36m 58.14s platform=CUDA
+  step=reverse_eq_153 time elapsed: 18h 39m 49.15s platform=CUDA
+  step=reverse_neq_153 time elapsed: 18h 40m 32.71s platform=CUDA
+round=154 platform=CUDA
+  step=forward_eq_154 time elapsed: 18h 43m 23.50s platform=CUDA
+  step=forward_neq_154 time elapsed: 18h 44m 7.10s platform=CUDA
+  step=reverse_eq_154 time elapsed: 18h 46m 58.10s platform=CUDA
+  step=reverse_neq_154 time elapsed: 18h 47m 41.74s platform=CUDA
+round=155 platform=CUDA
+  step=forward_eq_155 time elapsed: 18h 50m 33.04s platform=CUDA
+  step=forward_neq_155 time elapsed: 18h 51m 16.62s platform=CUDA
+  step=reverse_eq_155 time elapsed: 18h 54m 7.63s platform=CUDA
+  step=reverse_neq_155 time elapsed: 18h 54m 51.08s platform=CUDA
+round=156 platform=CUDA
+  step=forward_eq_156 time elapsed: 18h 57m 42.08s platform=CUDA
+  step=forward_neq_156 time elapsed: 18h 58m 25.61s platform=CUDA
+  step=reverse_eq_156 time elapsed: 19h 1m 16.96s platform=CUDA
+  step=reverse_neq_156 time elapsed: 19h 2m 0.53s platform=CUDA
+round=157 platform=CUDA
+  step=forward_eq_157 time elapsed: 19h 4m 51.60s platform=CUDA
+  step=forward_neq_157 time elapsed: 19h 5m 35.17s platform=CUDA
+  step=reverse_eq_157 time elapsed: 19h 8m 26.27s platform=CUDA
+  step=reverse_neq_157 time elapsed: 19h 9m 9.74s platform=CUDA
+round=158 platform=CUDA
+  step=forward_eq_158 time elapsed: 19h 12m 0.86s platform=CUDA
+  step=forward_neq_158 time elapsed: 19h 12m 44.37s platform=CUDA
+  step=reverse_eq_158 time elapsed: 19h 15m 35.42s platform=CUDA
+  step=reverse_neq_158 time elapsed: 19h 16m 19.00s platform=CUDA
+round=159 platform=CUDA
+  step=forward_eq_159 time elapsed: 19h 19m 9.78s platform=CUDA
+  step=forward_neq_159 time elapsed: 19h 19m 53.23s platform=CUDA
+  step=reverse_eq_159 time elapsed: 19h 22m 44.09s platform=CUDA
+  step=reverse_neq_159 time elapsed: 19h 23m 27.53s platform=CUDA
+round=160 platform=CUDA
+  step=forward_eq_160 time elapsed: 19h 26m 18.58s platform=CUDA
+  step=forward_neq_160 time elapsed: 19h 27m 1.97s platform=CUDA
+  step=reverse_eq_160 time elapsed: 19h 29m 52.94s platform=CUDA
+  step=reverse_neq_160 time elapsed: 19h 30m 36.44s platform=CUDA
+round=161 platform=CUDA
+  step=forward_eq_161 time elapsed: 19h 33m 27.46s platform=CUDA
+  step=forward_neq_161 time elapsed: 19h 34m 10.92s platform=CUDA
+  step=reverse_eq_161 time elapsed: 19h 37m 1.84s platform=CUDA
+  step=reverse_neq_161 time elapsed: 19h 37m 45.32s platform=CUDA
+round=162 platform=CUDA
+  step=forward_eq_162 time elapsed: 19h 40m 36.24s platform=CUDA
+  step=forward_neq_162 time elapsed: 19h 41m 19.63s platform=CUDA
+  step=reverse_eq_162 time elapsed: 19h 44m 10.83s platform=CUDA
+  step=reverse_neq_162 time elapsed: 19h 44m 54.21s platform=CUDA
+round=163 platform=CUDA
+  step=forward_eq_163 time elapsed: 19h 47m 45.22s platform=CUDA
+  step=forward_neq_163 time elapsed: 19h 48m 28.65s platform=CUDA
+  step=reverse_eq_163 time elapsed: 19h 51m 19.82s platform=CUDA
+  step=reverse_neq_163 time elapsed: 19h 52m 3.32s platform=CUDA
+round=164 platform=CUDA
+  step=forward_eq_164 time elapsed: 19h 54m 54.35s platform=CUDA
+  step=forward_neq_164 time elapsed: 19h 55m 37.92s platform=CUDA
+  step=reverse_eq_164 time elapsed: 19h 58m 29.09s platform=CUDA
+  step=reverse_neq_164 time elapsed: 19h 59m 12.71s platform=CUDA
+round=165 platform=CUDA
+  step=forward_eq_165 time elapsed: 20h 2m 3.86s platform=CUDA
+  step=forward_neq_165 time elapsed: 20h 2m 47.37s platform=CUDA
+  step=reverse_eq_165 time elapsed: 20h 5m 38.59s platform=CUDA
+  step=reverse_neq_165 time elapsed: 20h 6m 22.14s platform=CUDA
+round=166 platform=CUDA
+  step=forward_eq_166 time elapsed: 20h 9m 13.41s platform=CUDA
+  step=forward_neq_166 time elapsed: 20h 9m 56.73s platform=CUDA
+  step=reverse_eq_166 time elapsed: 20h 12m 47.68s platform=CUDA
+  step=reverse_neq_166 time elapsed: 20h 13m 31.20s platform=CUDA
+round=167 platform=CUDA
+  step=forward_eq_167 time elapsed: 20h 16m 22.58s platform=CUDA
+  step=forward_neq_167 time elapsed: 20h 17m 6.04s platform=CUDA
+  step=reverse_eq_167 time elapsed: 20h 19m 57.15s platform=CUDA
+  step=reverse_neq_167 time elapsed: 20h 20m 40.70s platform=CUDA
+round=168 platform=CUDA
+  step=forward_eq_168 time elapsed: 20h 23m 32.30s platform=CUDA
+  step=forward_neq_168 time elapsed: 20h 24m 15.74s platform=CUDA
+  step=reverse_eq_168 time elapsed: 20h 27m 7.05s platform=CUDA
+  step=reverse_neq_168 time elapsed: 20h 27m 50.58s platform=CUDA
+round=169 platform=CUDA
+  step=forward_eq_169 time elapsed: 20h 30m 41.91s platform=CUDA
+  step=forward_neq_169 time elapsed: 20h 31m 25.34s platform=CUDA
+  step=reverse_eq_169 time elapsed: 20h 34m 16.22s platform=CUDA
+  step=reverse_neq_169 time elapsed: 20h 34m 59.64s platform=CUDA
+round=170 platform=CUDA
+  step=forward_eq_170 time elapsed: 20h 37m 50.66s platform=CUDA
+  step=forward_neq_170 time elapsed: 20h 38m 34.17s platform=CUDA
+  step=reverse_eq_170 time elapsed: 20h 41m 25.05s platform=CUDA
+  step=reverse_neq_170 time elapsed: 20h 42m 8.49s platform=CUDA
+round=171 platform=CUDA
+  step=forward_eq_171 time elapsed: 20h 44m 59.71s platform=CUDA
+  step=forward_neq_171 time elapsed: 20h 45m 43.25s platform=CUDA
+  step=reverse_eq_171 time elapsed: 20h 48m 34.50s platform=CUDA
+  step=reverse_neq_171 time elapsed: 20h 49m 18.09s platform=CUDA
+round=172 platform=CUDA
+  step=forward_eq_172 time elapsed: 20h 52m 9.38s platform=CUDA
+  step=forward_neq_172 time elapsed: 20h 52m 52.89s platform=CUDA
+  step=reverse_eq_172 time elapsed: 20h 55m 43.97s platform=CUDA
+  step=reverse_neq_172 time elapsed: 20h 56m 27.39s platform=CUDA
+round=173 platform=CUDA
+  step=forward_eq_173 time elapsed: 20h 59m 18.46s platform=CUDA
+  step=forward_neq_173 time elapsed: 21h 0m 1.92s platform=CUDA
+  step=reverse_eq_173 time elapsed: 21h 2m 53.03s platform=CUDA
+  step=reverse_neq_173 time elapsed: 21h 3m 36.64s platform=CUDA
+round=174 platform=CUDA
+  step=forward_eq_174 time elapsed: 21h 6m 27.82s platform=CUDA
+  step=forward_neq_174 time elapsed: 21h 7m 11.37s platform=CUDA
+  step=reverse_eq_174 time elapsed: 21h 10m 2.39s platform=CUDA
+  step=reverse_neq_174 time elapsed: 21h 10m 45.87s platform=CUDA
+round=175 platform=CUDA
+  step=forward_eq_175 time elapsed: 21h 13m 37.04s platform=CUDA
+  step=forward_neq_175 time elapsed: 21h 14m 20.53s platform=CUDA
+  step=reverse_eq_175 time elapsed: 21h 17m 11.68s platform=CUDA
+  step=reverse_neq_175 time elapsed: 21h 17m 55.22s platform=CUDA
+round=176 platform=CUDA
+  step=forward_eq_176 time elapsed: 21h 20m 46.33s platform=CUDA
+  step=forward_neq_176 time elapsed: 21h 21m 29.84s platform=CUDA
+  step=reverse_eq_176 time elapsed: 21h 24m 20.80s platform=CUDA
+  step=reverse_neq_176 time elapsed: 21h 25m 4.26s platform=CUDA
+round=177 platform=CUDA
+  step=forward_eq_177 time elapsed: 21h 27m 55.40s platform=CUDA
+  step=forward_neq_177 time elapsed: 21h 28m 38.92s platform=CUDA
+  step=reverse_eq_177 time elapsed: 21h 31m 30.09s platform=CUDA
+  step=reverse_neq_177 time elapsed: 21h 32m 13.72s platform=CUDA
+round=178 platform=CUDA
+  step=forward_eq_178 time elapsed: 21h 35m 5.23s platform=CUDA
+  step=forward_neq_178 time elapsed: 21h 35m 48.78s platform=CUDA
+  step=reverse_eq_178 time elapsed: 21h 38m 40.01s platform=CUDA
+  step=reverse_neq_178 time elapsed: 21h 39m 23.50s platform=CUDA
+round=179 platform=CUDA
+  step=forward_eq_179 time elapsed: 21h 42m 14.91s platform=CUDA
+  step=forward_neq_179 time elapsed: 21h 42m 58.45s platform=CUDA
+  step=reverse_eq_179 time elapsed: 21h 45m 49.22s platform=CUDA
+  step=reverse_neq_179 time elapsed: 21h 46m 32.75s platform=CUDA
+round=180 platform=CUDA
+  step=forward_eq_180 time elapsed: 21h 49m 23.92s platform=CUDA
+  step=forward_neq_180 time elapsed: 21h 50m 7.37s platform=CUDA
+  step=reverse_eq_180 time elapsed: 21h 52m 58.23s platform=CUDA
+  step=reverse_neq_180 time elapsed: 21h 53m 41.62s platform=CUDA
+round=181 platform=CUDA
+  step=forward_eq_181 time elapsed: 21h 56m 32.48s platform=CUDA
+  step=forward_neq_181 time elapsed: 21h 57m 15.94s platform=CUDA
+  step=reverse_eq_181 time elapsed: 22h 0m 7.00s platform=CUDA
+  step=reverse_neq_181 time elapsed: 22h 0m 50.53s platform=CUDA
+round=182 platform=CUDA
+  step=forward_eq_182 time elapsed: 22h 3m 41.47s platform=CUDA
+  step=forward_neq_182 time elapsed: 22h 4m 25.02s platform=CUDA
+  step=reverse_eq_182 time elapsed: 22h 7m 15.70s platform=CUDA
+  step=reverse_neq_182 time elapsed: 22h 7m 59.19s platform=CUDA
+round=183 platform=CUDA
+  step=forward_eq_183 time elapsed: 22h 10m 50.24s platform=CUDA
+  step=forward_neq_183 time elapsed: 22h 11m 33.76s platform=CUDA
+  step=reverse_eq_183 time elapsed: 22h 14m 24.22s platform=CUDA
+  step=reverse_neq_183 time elapsed: 22h 15m 7.70s platform=CUDA
+round=184 platform=CUDA
+  step=forward_eq_184 time elapsed: 22h 17m 58.39s platform=CUDA
+  step=forward_neq_184 time elapsed: 22h 18m 41.85s platform=CUDA
+  step=reverse_eq_184 time elapsed: 22h 21m 33.15s platform=CUDA
+  step=reverse_neq_184 time elapsed: 22h 22m 16.72s platform=CUDA
+round=185 platform=CUDA
+  step=forward_eq_185 time elapsed: 22h 25m 7.96s platform=CUDA
+  step=forward_neq_185 time elapsed: 22h 25m 51.57s platform=CUDA
+  step=reverse_eq_185 time elapsed: 22h 28m 42.70s platform=CUDA
+  step=reverse_neq_185 time elapsed: 22h 29m 26.15s platform=CUDA
+round=186 platform=CUDA
+  step=forward_eq_186 time elapsed: 22h 32m 17.55s platform=CUDA
+  step=forward_neq_186 time elapsed: 22h 33m 1.08s platform=CUDA
+  step=reverse_eq_186 time elapsed: 22h 35m 52.14s platform=CUDA
+  step=reverse_neq_186 time elapsed: 22h 36m 35.73s platform=CUDA
+round=187 platform=CUDA
+  step=forward_eq_187 time elapsed: 22h 39m 27.12s platform=CUDA
+  step=forward_neq_187 time elapsed: 22h 40m 10.70s platform=CUDA
+  step=reverse_eq_187 time elapsed: 22h 43m 2.05s platform=CUDA
+  step=reverse_neq_187 time elapsed: 22h 43m 45.67s platform=CUDA
+round=188 platform=CUDA
+  step=forward_eq_188 time elapsed: 22h 46m 37.11s platform=CUDA
+  step=forward_neq_188 time elapsed: 22h 47m 20.55s platform=CUDA
+  step=reverse_eq_188 time elapsed: 22h 50m 11.58s platform=CUDA
+  step=reverse_neq_188 time elapsed: 22h 50m 55.09s platform=CUDA
+round=189 platform=CUDA
+  step=forward_eq_189 time elapsed: 22h 53m 46.09s platform=CUDA
+  step=forward_neq_189 time elapsed: 22h 54m 29.61s platform=CUDA
+  step=reverse_eq_189 time elapsed: 22h 57m 20.57s platform=CUDA
+  step=reverse_neq_189 time elapsed: 22h 58m 4.10s platform=CUDA
+round=190 platform=CUDA
+  step=forward_eq_190 time elapsed: 23h 0m 55.27s platform=CUDA
+  step=forward_neq_190 time elapsed: 23h 1m 38.86s platform=CUDA
+  step=reverse_eq_190 time elapsed: 23h 4m 29.90s platform=CUDA
+  step=reverse_neq_190 time elapsed: 23h 5m 13.42s platform=CUDA
+round=191 platform=CUDA
+  step=forward_eq_191 time elapsed: 23h 8m 4.47s platform=CUDA
+  step=forward_neq_191 time elapsed: 23h 8m 48.07s platform=CUDA
+  step=reverse_eq_191 time elapsed: 23h 11m 39.27s platform=CUDA
+  step=reverse_neq_191 time elapsed: 23h 12m 22.84s platform=CUDA
+round=192 platform=CUDA
+  step=forward_eq_192 time elapsed: 23h 15m 14.37s platform=CUDA
+  step=forward_neq_192 time elapsed: 23h 15m 57.93s platform=CUDA
+  step=reverse_eq_192 time elapsed: 23h 18m 48.77s platform=CUDA
+  step=reverse_neq_192 time elapsed: 23h 19m 32.21s platform=CUDA
+round=193 platform=CUDA
+  step=forward_eq_193 time elapsed: 23h 22m 23.34s platform=CUDA
+  step=forward_neq_193 time elapsed: 23h 23m 6.97s platform=CUDA
+  step=reverse_eq_193 time elapsed: 23h 25m 58.47s platform=CUDA
+  step=reverse_neq_193 time elapsed: 23h 26m 42.14s platform=CUDA
+round=194 platform=CUDA
+  step=forward_eq_194 time elapsed: 23h 29m 33.55s platform=CUDA
+  step=forward_neq_194 time elapsed: 23h 30m 17.05s platform=CUDA
+  step=reverse_eq_194 time elapsed: 23h 33m 8.25s platform=CUDA
+  step=reverse_neq_194 time elapsed: 23h 33m 51.74s platform=CUDA
+round=195 platform=CUDA
+  step=forward_eq_195 time elapsed: 23h 36m 42.93s platform=CUDA
+  step=forward_neq_195 time elapsed: 23h 37m 26.39s platform=CUDA
+  step=reverse_eq_195 time elapsed: 23h 40m 17.33s platform=CUDA
+  step=reverse_neq_195 time elapsed: 23h 41m 0.81s platform=CUDA
+round=196 platform=CUDA
+  step=forward_eq_196 time elapsed: 23h 43m 51.89s platform=CUDA
+  step=forward_neq_196 time elapsed: 23h 44m 35.36s platform=CUDA
+  step=reverse_eq_196 time elapsed: 23h 47m 26.61s platform=CUDA
+  step=reverse_neq_196 time elapsed: 23h 48m 10.14s platform=CUDA
+round=197 platform=CUDA
+  step=forward_eq_197 time elapsed: 23h 51m 1.27s platform=CUDA
+  step=forward_neq_197 time elapsed: 23h 51m 44.82s platform=CUDA
+  step=reverse_eq_197 time elapsed: 23h 54m 36.02s platform=CUDA
+  step=reverse_neq_197 time elapsed: 23h 55m 19.51s platform=CUDA
+round=198 platform=CUDA
+  step=forward_eq_198 time elapsed: 23h 58m 10.59s platform=CUDA
+  step=forward_neq_198 time elapsed: 23h 58m 54.07s platform=CUDA
+  step=reverse_eq_198 time elapsed: 24h 1m 45.27s platform=CUDA
+  step=reverse_neq_198 time elapsed: 24h 2m 28.79s platform=CUDA
+round=199 platform=CUDA
+  step=forward_eq_199 time elapsed: 24h 5m 20.09s platform=CUDA
+  step=forward_neq_199 time elapsed: 24h 6m 3.65s platform=CUDA
+  step=reverse_eq_199 time elapsed: 24h 8m 54.72s platform=CUDA
+  step=reverse_neq_199 time elapsed: 24h 9m 38.25s platform=CUDA
